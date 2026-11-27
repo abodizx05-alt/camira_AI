@@ -1,0 +1,11 @@
+# ثبّت torch مع CUDA أولاً (لكرت NVIDIA):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+# بعدين:
+#   pip install -r requirements.txt
+ultralytics
+open_clip_torch
+opencv-python
+pillow
+numpy
+arabic-reshaper
+python-bidi

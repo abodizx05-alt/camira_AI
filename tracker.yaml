@@ -1,0 +1,8 @@
+# إعدادات التتبع (ByteTrack) معدّلة عشان ما يضيّع الشخص بسهولة
+tracker_type: bytetrack
+track_high_thresh: 0.3   # الاكتشافات القوية
+track_low_thresh: 0.1    # الاكتشافات الضعيفة تُستخدم لإكمال تتبع موجود
+new_track_thresh: 0.35   # أقل ثقة لبدء شخص جديد
+track_buffer: 60         # كم فريم نتذكر الشخص لو اختفى (أطول = أقل ضياع)
+match_thresh: 0.85
+fuse_score: True
